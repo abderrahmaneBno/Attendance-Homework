@@ -1,6 +1,6 @@
 
 <?php
-// Developed by: YOUR FULL NAME
+// Developed by: bounouiou abderrahmane
 
 // 1. Connect to MySQL server
 $conn = new mysqli("localhost", "root", "");
