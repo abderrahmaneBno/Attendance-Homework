@@ -1,6 +1,6 @@
 
 <?php
-// Developed by: YOUR FULL NAME
+// Developed by:bounouiou abderrahmane
 
 require_once "db.php";
 

@@ -1,6 +1,6 @@
 
 <?php
-// Developed by: YOUR FULL NAME
+// Developed by: bounouiou abderrahmane
 
 $conn = new mysqli("localhost", "root", "", "attendance");
 
